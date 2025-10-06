@@ -1,0 +1,15 @@
+logs/
+airflow.cfg
+airflow.db
+__pycache__/
+*.pyc
+.venv/
+.env
+.idea/
+.vscode/
+.DS_Store
+*.key
+*.pem
+*.p12
+*.creds
+*.token

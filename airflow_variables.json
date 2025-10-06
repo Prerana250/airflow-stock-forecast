@@ -1,0 +1,20 @@
+{
+  "sf_database": "USER_DB_FLAMINGO",
+  "sf_schema_raw": "RAW",
+  "sf_schema_adhoc": "ADHOC",
+  "sf_schema_analytics": "ANALYTICS",
+  "sf_warehouse": "FLAMINGO_QUERY_WH",
+  "sf_role": "TRAINING_ROLE",
+
+  "sf_table_raw_market_data": "RAW.MARKET_DATA",
+  "sf_table_audit_loads": "RAW.LOAD_AUDIT",
+  "sf_view_market_data": "ADHOC.MARKET_DATA_VIEW",
+  "sf_table_forecast": "ADHOC.MARKET_DATA_FORECAST",
+  "sf_table_final_market": "ANALYTICS.MARKET_DATA",
+
+  "yfinance_symbols": ["AAPL", "GOOG"],
+  "yfinance_lookback_days": "30",
+
+  "forecast_function_name": "ANALYTICS.PREDICT_STOCK_PRICE",
+  "forecast_periods": "7"
+}
